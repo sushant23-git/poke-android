@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.log
+build/
+pokekiller_debug.keystore
+*.keystore
+*.jks
+!pokekiller.apk
